@@ -1,0 +1,9 @@
+import qrcode
+
+def create_qr(text, filename="qr.png"):
+    img = qrcode.make(text)
+    img.save(filename)
+    print(f"QR Code saved as {filename}")
+
+if __name__ == "__main__":
+    create_qr("https://github.com/")
